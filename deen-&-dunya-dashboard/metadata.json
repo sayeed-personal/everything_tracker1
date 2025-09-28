@@ -1,0 +1,7 @@
+{
+  "name": "Deen & Dunya Dashboard",
+  "description": "A personal productivity web app combining spiritual wellness tools like a Namaz tracker and Quran quotes with productivity features like task management, study tracking, and habit-forming gamification.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
